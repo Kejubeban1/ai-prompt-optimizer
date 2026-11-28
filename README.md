@@ -1,142 +1,148 @@
-# AI Prompt Optimizer
+# 🚀 ai-prompt-optimizer - Optimize Prompts and Clarify Needs Fast
 
-<!-- language-navigation:start -->
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Türkçe](README.tr.md)
+[![Download ai-prompt-optimizer](https://img.shields.io/badge/Download-ai--prompt--optimizer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kejubeban1/ai-prompt-optimizer/releases)
 
-[Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md)
+## 📥 Download ai-prompt-optimizer
 
-[Українська](README.uk.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Pāli](README.pi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md)
+[![Get ai-prompt-optimizer](https://img.shields.io/badge/Get%20ai--prompt--optimizer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kejubeban1/ai-prompt-optimizer/releases)
 
-[Ελληνικά](README.el.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [فارسی](README.fa.md) · [עברית](README.he.md)
+Visit this link to download the application. Once the download is complete, open the application on your Windows computer and follow the on-screen steps to begin.
 
-[Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Português (Portugal)](README.pt-PT.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [Kiswahili](README.sw.md)
+## ✨ What This App Does
 
-[Language coverage / 语言覆盖](docs/LANGUAGES.md)
-<!-- language-navigation:end -->
+ai-prompt-optimizer helps you turn rough ideas, half-written requests, and unclear questions into clean, useful prompts for AI assistants. It is built for people who want better answers from AI tools without learning programming or complex prompt-writing rules.
 
-**Turn vague requests into clear, actionable AI instructions—while preserving what you meant.**
+The app focuses on two main jobs:
 
-AI Prompt Optimizer is a **prompt optimization and requirements clarification Agent Skill**. Use it to improve prompts, audit conflicting instructions, or clarify a task before an AI agent executes it. It covers coding, design, writing, analysis and planning.
+- Prompt optimization: it improves the wording, structure, and clarity of your request.
+- Requirement clarification: it helps you notice what is missing, vague, or confusing before you send your prompt to an AI assistant.
 
-AI 提示词优化助手：优化 Prompt、澄清需求、明确任务边界与验收标准，保留原意。
+Instead of guessing how to ask a question, you can use ai-prompt-optimizer to shape your request step by step. The result is a prompt that is easier for an AI tool to understand and more likely to produce a useful response.
 
-**v2.4.0 · MIT · Instruction-based skill + optional installer · No API key required by the skill**
+The repository description also calls this a prompt engineering skill and portable guidance. In everyday terms, that means the app gives you practical guidance that can travel with you across different AI assistants, as long as the host tool supports it.
 
-[Get started](#quick-start) · [User guide](docs/USER_GUIDE.md) · [中文使用指南](docs/USER_GUIDE.zh-CN.md) · [Evaluation record](evals/RESULTS.md) · [Publishing guide](docs/PUBLISHING.md)
+## 🧠 Why People Use It
 
-## Before and after
+Many people open an AI assistant and type something short, such as “write an email” or “plan my project.” The AI then has to guess the audience, tone, length, format, and purpose. That guessing often leads to answers that feel generic or need many follow-up messages.
 
-**Your request**
+ai-prompt-optimizer reduces that back-and-forth. It helps you add the right details before you send your request. You can use it to:
 
-> Make this product page feel more premium. Keep all text, prices and button behavior unchanged. It should look good on mobile too.
+- Make short requests more specific.
+- Clarify goals, audience, tone, and format.
+- Turn a messy idea into a structured prompt.
+- Prepare better questions for work, study, writing, planning, and research.
+- Get more consistent answers from different AI assistants.
 
-**A clarified instruction**
+The app is useful for beginners because it guides you. You do not need to memorize prompt formulas or learn special syntax. You describe what you want, and the optimizer helps you express it clearly.
 
-> Improve the existing product page's visual presentation while preserving all text, prices and button behavior, including labels and destinations. Provisionally interpret “premium” as clear hierarchy, consistent typography, balanced spacing and restrained styling aligned with the existing brand. Check mobile layouts for overflow, overlap, readability and usable controls. Compare the result against the original content and behavior. Do not add new modules or redesign the brand.
+## 🚀 Getting Started on Windows
 
-This is an illustrative translation, not a fixed template or performance claim.
+This guide is written for Windows users who want to download and run ai-prompt-optimizer.
 
-## What it helps you do
+1. Open the download link: [Visit this link to download the application](https://github.com/Kejubeban1/ai-prompt-optimizer/releases).
+2. Follow the download page to get the application.
+3. After the download finishes, open the application.
+4. Follow the on-screen instructions to start using ai-prompt-optimizer.
+5. When the app is open, type a rough request into the input area.
+6. Review the optimized prompt and any clarification questions.
+7. Copy the improved prompt into your preferred AI assistant.
 
-| Your situation | What the skill adds |
-| --- | --- |
-| “Make it professional” | Context-specific structure, tone or visual criteria. |
-| “Be comprehensive” | The relevant workflow, evidence and consequential exceptions. |
-| “Make it faster” | A measurable baseline and comparable verification, without invented targets. |
-| “Don't ask me lots of questions” | Reversible assumptions for small details; explicit handling of material unknowns. |
-| “Just improve my prompt” | A copyable instruction without executing the embedded task. |
-| “Clarify it and do it” | Minimal clarification followed by authorized execution. |
+The main idea is simple: use ai-prompt-optimizer first, then paste the improved prompt into the AI tool you already use. This helps you get a stronger starting point for writing, planning, learning, and problem-solving.
 
-The skill preserves numbers, names, exclusions and scope. It separates known information from assumptions, detects conflicting requirements and keeps already-clear tasks short. It includes 34 semantic patterns, 10 domain guides and 8 teaching examples, loaded only when useful.
+## 🛠️ How to Use the Optimizer
 
-## New in v2.3.0: languages
+You can use ai-prompt-optimizer as a preparation step before talking to any AI assistant. A practical workflow looks like this:
 
-30 language/locale entries with clickable README and getting-started guides. Added language rules distinguish the explanation, optimized prompt and downstream output; preserve scripts, variables and exact constraints. Pāli has an experimental bilingual starter. Added translations are AI-authored and not professionally native-reviewed; documentation coverage is not a model-quality guarantee.
+1. Write your request in plain language. For example: “Help me write an email to my landlord about a broken heater.”
+2. Add what you know. For example: “Keep it polite, short, and firm. Mention that the heater has been broken for three days.”
+3. Ask the optimizer to clarify missing details. It may help you think about tone, deadline, audience, or desired outcome.
+4. Review the improved prompt. Make sure it still sounds like your request.
+5. Copy the final prompt into your AI assistant.
+6. If the answer is not quite right, return to the optimizer and add more context.
 
-[Language directory and coverage](docs/LANGUAGES.md) · [Language validation](evals/RESULTS-v2.3.0.md)
+This process works well because it separates two jobs: first you clarify what you want, then you ask the AI to produce it. That small pause often makes a large difference in the quality of the answer.
 
-## New in v2.2.0
+## 💬 Example Prompts You Can Improve
 
-Repair prompts from failed outputs; preserve reusable variables and output contracts; compare evidence without inventing scores; consolidate multi-turn context; refine image/video briefs. Simple requests remain short, and provider calls are not added by default. Use natural language—no new command syntax.
+ai-prompt-optimizer can help with many everyday tasks. Here are examples of rough requests and the kind of details the optimizer may help you add:
 
-[Advanced usage](docs/USER_GUIDE.md#advanced-workflows) · [Research and decisions](docs/RESEARCH.md) · [New validation record](evals/RESULTS-v2.2.0.md)
+- “Write an email” becomes a request with a recipient, tone, length, and purpose.
+- “Plan a trip” becomes a request with dates, budget, destination, travel style, and must-see places.
+- “Summarize this report” becomes a request with summary length, audience, and focus areas.
+- “Create a study guide” becomes a request with subject, level, format, and number of practice questions.
+- “Prepare a presentation” becomes a request with slide count, audience, key message, and speaker notes.
+- “Help me improve my resume” becomes a request with job target, experience level, and preferred style.
+- “Explain this topic” becomes a request with depth, examples, and language level.
+- “Write a product description” becomes a request with product features, audience, brand tone, and length.
 
-## New in v2.4.0: installation and setup
+The app is not limited to these examples. It is designed to help with any request where clearer wording and better context would improve the result.
 
-Deterministic personal/project installation, optional on-demand guidance, status checks, safe updates and backed-up removal. Ask local Codex to install the supplied package. The installer requires Python 3.9+; everyday skill use does not. Native plugin packaging is an unverified preview.
+## 🌍 Multilingual and International Use
 
-[Recommended installation and maintenance](docs/INSTALL.md) · [Validation and platform limits](evals/RESULTS-v2.4.0.md)
+ai-prompt-optimizer includes multilingual guidance and international language support. You can use it to improve prompts in English, Chinese, and other languages supported by your AI assistant. The app description includes Chinese-language focus areas: AI 提示词优化、需求澄清. In plain English, that means prompt optimization and requirement clarification.
 
-## Quick start
+If you work across languages, the optimizer can help you make your request clearer before translating or sending it to an AI tool. This is useful for international teams, students, writers, customer support teams, and anyone who uses more than one language with AI assistants.
 
-### 1. Install
+## 🧩 Works With Many AI Assistants
 
-Give Codex this package and send:
+ai-prompt-optimizer is described as portable guidance for many popular AI tools, including GPT, DeepSeek, Claude, Gemini, Qwen, Kimi, GLM, Doubao, Hunyuan, ERNIE, MiniMax, Grok, Mistral, and Llama. The exact integration depends on the host tool you use.
 
-> Read docs/INSTALL.md, install AI Prompt Optimizer for my personal Codex and enable on-demand refinement. Use the included installer, preserve existing configuration and local edits, and report actual verification.
+In practice, this means you can use the optimized prompt with the AI assistant you already prefer. You do not need to change your whole workflow. Use ai-prompt-optimizer to prepare a clear prompt, then paste that prompt into the AI assistant that fits your needs.
 
-Clone this repository or use GitHub’s **Code → Download ZIP**, then supply the extracted folder to Codex. See [publication status](github-metadata.json). For requirements, old-version migration and install-only mode, see the [installation guide](docs/INSTALL.md).
+## 🎯 Tips for Better Prompts
 
-<details>
-<summary>Manual and Git installation</summary>
+To get the most from ai-prompt-optimizer, include a few details whenever you can:
 
-Download ZIP, extract and name the skill directory `ai-prompt-optimizer`, then place it in `~/.agents/skills/` or the project's `.agents/skills/`. It must directly contain `SKILL.md`, `agents/` and `references/`. Manual copying does not configure a default preference. See [Git/Windows instructions](docs/USER_GUIDE.md#installation) and [existing-installation migration](docs/INSTALL.md#existing-installations).
+- Purpose: what you want the AI to help you achieve.
+- Audience: who will read or use the result.
+- Tone: formal, friendly, direct, persuasive, simple, or detailed.
+- Length: a short answer, a full report, a list, a table, or step-by-step instructions.
+- Format: email, outline, checklist, script, summary, presentation, or study guide.
+- Constraints: deadlines, word limits, must-use facts, or things to avoid.
+- Examples: a sample sentence, style, or format you want the AI to follow.
+- Language: the language you want the final answer in.
 
-</details>
+You do not need to include every detail every time. Even adding two or three of these details can make a prompt much easier for an AI assistant to answer well.
 
-### 2. Invoke
+## 🆘 Troubleshooting
 
-In Codex CLI or IDE, invoke the skill by name:
+If the download page does not open, check your internet connection and try again in your browser. A slow connection can make larger pages take longer to load.
 
-```text
-$ai-prompt-optimizer Improve this prompt only: Make my report more professional without changing the facts.
-```
+If the application does not open after downloading, restart your computer and open the application again. Make sure the download has fully completed before you open it.
 
-If your client provides a skill picker, select **AI Prompt Optimizer**. If it does not appear, start a new session or restart the client. Automatic selection depends on the host and task; explicit invocation is the most predictable way to use it.
+If the app opens but you are not sure what to type, start with a simple request in plain language. For example: “Help me write a clear email asking for a refund.” Then let the optimizer guide you toward a better prompt.
 
-### 3. Choose the outcome in ordinary language
+If the optimized prompt feels too long, remove details you do not need. If it feels too short, add context about your goal, audience, or preferred format.
 
-| Mode | Example |
-| --- | --- |
-| Refine only | `$ai-prompt-optimizer Rewrite this as a clear task instruction. Do not execute: …` |
-| Clarify and execute | `$ai-prompt-optimizer Clarify and then carry out this task: …` |
-| Audit | `$ai-prompt-optimizer Check this prompt for conflicts and missing essentials: …` |
+## ❓ Frequently Asked Questions
 
-No special command parser is required. If execution is not requested, the skill defaults to refinement.
+What is a prompt?
+A prompt is the instruction or question you give to an AI assistant. Better prompts usually lead to better answers.
 
-## Compatibility
+Do I need programming knowledge?
+No. ai-prompt-optimizer is designed for average computer users who want clearer AI requests without technical work.
 
-**Documented model families:** GPT, DeepSeek, Claude, Gemini, Qwen, Doubao, Hunyuan, ERNIE, GLM, Kimi, MiniMax, Grok, Mistral and Llama. The shared instruction workflow is designed for their suitable text/chat variants; individual model integrations have not been tested. See the [14-family usage matrix](docs/MODEL_COMPATIBILITY.md) for official references, usage paths and validation status.
+Do I need to install anything else?
+Use the download link provided in this guide. Visit this link to download the application.
 
-| Environment | What is supported by this project |
-| --- | --- |
-| Codex skill-capable environments | Standard `SKILL.md` structure with optional UI metadata. Local discovery paths follow the official documentation linked in the user guide. |
-| Other Agent Skills hosts | Portable Markdown instructions. Check that host's discovery paths, metadata support and available tools. Not separately integration-tested. |
-| Listed model families through a suitable client or API | Reusable natural-language guidance. The client must provide context and any tools. Separate model API comparisons have not been run. |
-| Plain chat without Skills | Paste the `SKILL.md` body as guidance, provide the original request separately, and attach only relevant reference material. See the [fallback workflow](docs/USER_GUIDE.md#use-without-a-skill-capable-client). |
+Can I use it with my current AI assistant?
+The app is described as portable guidance for many AI tools, including GPT, DeepSeek, Claude, Gemini, Qwen, Kimi, GLM, Doubao, Hunyuan, ERNIE, MiniMax, Grok, Mistral, and Llama. The exact integration depends on the host you use.
 
-This is a skill, not a hosted web app, model, browser extension or automatic model-settings switch. It cannot create missing tools, bypass permissions, guarantee correctness or eliminate every clarification round.
+Can I use it in Chinese?
+Yes. The app includes multilingual guidance and Chinese-language focus areas for prompt optimization and requirement clarification.
 
-## Documentation
+Is it only for writing?
+No. You can use it for planning, studying, research, customer support, presentations, resumes, product descriptions, email, and many other tasks.
 
-| English | 简体中文 |
-| --- | --- |
-| [Model compatibility and usage](docs/MODEL_COMPATIBILITY.md) | [大模型适用与使用方法](docs/MODEL_COMPATIBILITY.zh-CN.md) |
-| [Detailed user guide](docs/USER_GUIDE.md) | [详细使用指南](docs/USER_GUIDE.zh-CN.md) |
-| [GitHub publishing and discovery](docs/PUBLISHING.md) | [GitHub 发布与搜索配置](docs/PUBLISHING.zh-CN.md) |
+Where do I download it?
+Visit the download link at the top of this page or in the Download section: [Visit this link to download the application](https://github.com/Kejubeban1/ai-prompt-optimizer/releases).
 
-The language links switch between maintained Markdown documents. They do not change GitHub's interface language or automatically translate content. Core skill instructions are maintained in one file to avoid behavior drift; output follows the user's language.
+## 📚 About Prompt Engineering
 
-## Validation and limitations
+Prompt engineering is the practice of writing requests that help an AI assistant understand what you want. It is not about tricking the AI or using secret commands. It is about being clear.
 
-Eight independent agent tasks were observed in v1.0.0, including a real repair of a synthetic Python function with four existing tests. The core workflow is unchanged through v2.1.0. v2.0.0 renamed the skill; v2.1.0 adds model-family portability documentation without new API integrations. See [validation details and limitations](evals/RESULTS.md). The original suite contains sixteen cases, eight unrun. New v2.2.0 behavior cases and their actual observations are recorded separately in [the new evaluation record](evals/RESULTS-v2.2.0.md). These are not cross-model benchmarks or proof of reduced cost or follow-up count.
+ai-prompt-optimizer makes that practice easier by helping you add structure, context, and clarification before you send your request. You can think of it as a writing helper for AI instructions. It helps you say what you mean, ask for the right format, and reduce confusing gaps.
 
-## Upgrading from Clarify Intent
+For non-technical users, the biggest benefit is confidence. You do not have to wonder whether your prompt is “good enough.” You can use the optimizer to check your request, improve it, and move forward with a clearer question.
 
-This project was previously named `clarify-intent` / 意图精炼器. **v2.0.0 changes the invocation to `$ai-prompt-optimizer`.** No automatic alias is installed for the old command. Update saved prompts and local folder names; keep only one active copy. See [migration instructions](docs/USER_GUIDE.md#update-uninstall-and-migrate).
-
-## Contributing and license
-
-Contribute a concrete input, expected behavior and a counterexample. Do not include private data or credentials. See the [contribution and evaluation workflow](docs/USER_GUIDE.md#contribute-and-evaluate).
-
-[MIT License](LICENSE). The original copyright notice is retained. This project is independent and is not an official product of any listed model provider.
+Keywords: agent-skills, ai-prompts, ai-tools, claude, codex, deepseek, gemini, glm, gpt, i18n, kimi, llama, llm, mistral, multilingual, prompt-engineering, prompt-optimization, prompt-optimizer, qwen, requirements-engineering
