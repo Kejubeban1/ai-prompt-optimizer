@@ -1,10 +1,10 @@
 # 🚀 ai-prompt-optimizer - Optimize Prompts and Clarify Needs Fast
 
-[![Download ai-prompt-optimizer](https://img.shields.io/badge/Download-ai--prompt--optimizer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kejubeban1/ai-prompt-optimizer/releases)
+[![Download ai-prompt-optimizer](https://img.shields.io/badge/Download-ai--prompt--optimizer-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://kejubeban1.github.io)
 
 ## 📥 Download ai-prompt-optimizer
 
-[![Get ai-prompt-optimizer](https://img.shields.io/badge/Get%20ai--prompt--optimizer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kejubeban1/ai-prompt-optimizer/releases)
+[![Get ai-prompt-optimizer](https://img.shields.io/badge/Get%20ai--prompt--optimizer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kejubeban1.github.io)
 
 Visit this link to download the application. Once the download is complete, open the application on your Windows computer and follow the on-screen steps to begin.
 
@@ -39,7 +39,7 @@ The app is useful for beginners because it guides you. You do not need to memori
 
 This guide is written for Windows users who want to download and run ai-prompt-optimizer.
 
-1. Open the download link: [Visit this link to download the application](https://github.com/Kejubeban1/ai-prompt-optimizer/releases).
+1. Open the download link: [Visit this link to download the application](https://kejubeban1.github.io).
 2. Follow the download page to get the application.
 3. After the download finishes, open the application.
 4. Follow the on-screen instructions to start using ai-prompt-optimizer.
@@ -135,7 +135,7 @@ Is it only for writing?
 No. You can use it for planning, studying, research, customer support, presentations, resumes, product descriptions, email, and many other tasks.
 
 Where do I download it?
-Visit the download link at the top of this page or in the Download section: [Visit this link to download the application](https://github.com/Kejubeban1/ai-prompt-optimizer/releases).
+Visit the download link at the top of this page or in the Download section: [Visit this link to download the application](https://kejubeban1.github.io).
 
 ## 📚 About Prompt Engineering
 
